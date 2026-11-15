@@ -90,7 +90,7 @@ dfree cache time = 60
 sudo zfs set groupquota@marketing=10T tank
 ```
 
-Feel free to use `dfree cache time` to what
+
 
 ## CLI Usage
 
