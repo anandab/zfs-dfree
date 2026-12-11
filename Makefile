@@ -11,7 +11,7 @@ build:
 	$(CARGO) build --release
 
 install: build
-	sudo install -m 0755 target/release/$(TARGET) $(BINDIR)/$(TARGET)
+	install -m 0755 target/release/$(TARGET) $(BINDIR)/$(TARGET)
 
 test:
 	$(CARGO) test
