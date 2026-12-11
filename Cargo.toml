@@ -1,6 +1,6 @@
 [package]
 name = "zfs-dfree"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 authors = ["Ananda B <anandab@users.noreply.github.com>"]
 description = "Fast, zero-shell ZFS user/group quota & volume helper for Samba dfree"
